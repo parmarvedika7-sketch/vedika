@@ -1,0 +1,333 @@
+# Premium Responsive Bootstrap Form with WhatsApp Integration
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive User Form</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      min-height:100vh;
+      background:linear-gradient(135deg,#ffb347,#ffcc33);
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:30px 15px;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    .main-box{
+      width:100%;
+      max-width:1000px;
+      background:white;
+      border-radius:25px;
+      overflow:hidden;
+      box-shadow:0px 10px 40px rgba(0,0,0,0.2);
+    }
+
+    .row-custom{
+      display:flex;
+      flex-wrap:wrap;
+    }
+
+    .left-side{
+      flex:1;
+      min-width:300px;
+      background:linear-gradient(135deg,#25D366,#128C7E);
+      color:white;
+      padding:60px 40px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .left-side h1{
+      font-size:45px;
+      font-weight:bold;
+      margin-bottom:20px;
+    }
+
+    .left-side p{
+      font-size:18px;
+      line-height:30px;
+    }
+
+    .right-side{
+      flex:1.5;
+      min-width:300px;
+      padding:40px;
+    }
+
+    .title{
+      font-size:35px;
+      font-weight:bold;
+      margin-bottom:30px;
+      text-align:center;
+      color:#ff6600;
+    }
+
+    .form-control,
+    .form-select{
+      border-radius:12px;
+      padding:14px;
+      border:1px solid #ccc;
+      transition:0.3s;
+    }
+
+    .form-control:focus,
+    .form-select:focus{
+      border-color:#25D366;
+      box-shadow:0px 0px 10px rgba(37,211,102,0.4);
+    }
+
+    .btn-submit{
+      width:100%;
+      padding:14px;
+      border:none;
+      border-radius:12px;
+      background:#25D366;
+      color:white;
+      font-size:20px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .btn-submit:hover{
+      background:#128C7E;
+      transform:scale(1.02);
+    }
+
+    textarea{
+      resize:none;
+    }
+
+    @media(max-width:768px){
+
+      .left-side{
+        text-align:center;
+        padding:40px 25px;
+      }
+
+      .left-side h1{
+        font-size:35px;
+      }
+
+      .right-side{
+        padding:25px;
+      }
+
+      .title{
+        font-size:28px;
+      }
+
+    }
+
+  </style>
+
+</head>
+<body>
+
+<div class="main-box">
+
+  <div class="row-custom">
+
+    <div class="left-side">
+      <h1>Welcome</h1>
+
+      <p>
+        Fill this beautiful responsive form and send your details directly on WhatsApp.
+      </p>
+
+      <br>
+
+      <p>
+        ✔ Responsive Design<br>
+        ✔ Bootstrap UI<br>
+        ✔ WhatsApp Integration<br>
+        ✔ Mobile Friendly
+      </p>
+    </div>
+
+
+    <div class="right-side">
+
+      <h2 class="title">Aman Parmar Registration Form</h2>
+
+      <form id="userForm">
+
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Enter Full Name" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter Email" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-control" id="phone" placeholder="Enter Phone Number" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter Password" required>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Address</label>
+            <input type="text" class="form-control" id="address" placeholder="Enter Address" required>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">City</label>
+            <input type="text" class="form-control" id="city" placeholder="City" required>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">State</label>
+            <select class="form-select" id="state" required>
+              <option value="">Choose...</option>
+              <option>Rajasthan</option>
+              <option>Delhi</option>
+              <option>Punjab</option>
+              <option>Haryana</option>
+              <option>Uttar Pradesh</option>
+            </select>
+          </div>
+
+          <div class="col-md-4">
+            <label class="form-label">ZIP Code</label>
+            <input type="text" class="form-control" id="zip" placeholder="ZIP" required>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Gender</label>
+            <select class="form-select" id="gender" required>
+              <option value="">Select Gender</option>
+              <option>Male</option>
+              <option>Female</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Date of Birth</label>
+            <input type="date" class="form-control" id="dob" required>
+          </div>
+
+          <div class="col-12">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" id="message" placeholder="Write Something..."></textarea>
+          </div>
+
+          <div class="col-12">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" required>
+              <label class="form-check-label">
+                I agree to Terms & Conditions
+              </label>
+            </div>
+          </div>
+
+          <div class="col-12 mt-3">
+            <button type="submit" class="btn-submit">
+              Submit on WhatsApp
+            </button>
+          </div>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+
+document.getElementById("userForm").addEventListener("submit", function(e){
+
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+  let phone = document.getElementById("phone").value;
+  let password = document.getElementById("password").value;
+  let address = document.getElementById("address").value;
+  let city = document.getElementById("city").value;
+  let state = document.getElementById("state").value;
+  let zip = document.getElementById("zip").value;
+  let gender = document.getElementById("gender").value;
+  let dob = document.getElementById("dob").value;
+  let message = document.getElementById("message").value;
+
+  let whatsappNumber = "917014957586";
+
+  let text = `
+*New Registration*%0A%0A
+*Name:* ${name}%0A
+*Email:* ${email}%0A
+*Phone:* ${phone}%0A
+*Password:* ${password}%0A
+*Address:* ${address}%0A
+*City:* ${city}%0A
+*State:* ${state}%0A
+*ZIP:* ${zip}%0A
+*Gender:* ${gender}%0A
+*DOB:* ${dob}%0A
+*Message:* ${message}`;
+
+  let url = `https://wa.me/${whatsappNumber}?text=${text}`;
+
+  window.open(url,'_blank');
+
+});
+
+</script>
+
+</body>
+</html>
+```
+
+## WhatsApp Number Change
+
+```javascript
+let whatsappNumber = "919876543210";
+```
+
+Ismein apna WhatsApp number daal do.
+
+Example:
+
+```javascript
+let whatsappNumber = "91YOURNUMBER";
+```
+
+## Features
+
+* Premium UI Design
+* Fully Responsive
+* Mobile Friendly
+* WhatsApp Integration
+* Bootstrap Form
+* Stylish Layout
+* Smooth Hover Effects
+* Modern Form Design
